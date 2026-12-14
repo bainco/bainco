@@ -14,10 +14,6 @@
 * B.S.C.S Computer Science, University of South Carolina
 * B.S. in Mathematics, University of South Carolina
 
-
-<p align="center">
-[![Connor's GitHub stats](https://github-stats-extended.vercel.app/api?username=bainco)](https://github.com/stats-organization/github-stats-extended)
-</p>
 <p align="center">
 <a href="https://git.io/streak-stats">
     <img src="https://streak-stats.demolab.com/?user=bainco&theme=tokyonight&private=true" />
